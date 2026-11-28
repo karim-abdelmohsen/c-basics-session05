@@ -19,11 +19,19 @@
             /* 2- Add an internal int copiesInStock = 5; field to Book.
                Print it from Main. Does it compile? Why?
             */
-            Console.WriteLine(book.copiesInStock);   
+            Console.WriteLine(book.copiesInStock);
             // Yes, it compiles.
             // Why: internal members are accessible anywhere inside the SAME assembly (project),
             // and Program and Book are both in the same project.
             #endregion
+            #region Question(3)
+            /* 3- Add a public string Title; field to Book.
+               Set it and print it from Main.
+            */
+            book.Title = "Clean Code";
+            Console.WriteLine(book.Title);  
+            #endregion
+
 
 
         }

@@ -15,6 +15,12 @@ namespace c_basics_session05
             // Q2
         internal int copiesInStock = 5;
         #endregion
+        #region Question(3)
+            // Q3
+        public string Title;
+        #endregion
+
+
 
 
     }
