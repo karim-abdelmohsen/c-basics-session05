@@ -10,11 +10,21 @@
                Try to print it from Main (outside the class). What happens, and why?
             */
             Book book = new Book();
-             Console.WriteLine(book.password);  
+            // Console.WriteLine(book.password);  
             // Compile Error CS0122
             // What happens: compile error ('Book.password' is inaccessible due to its protection level).
             // Why: private members are accessible ONLY inside the class that declares them.
             #endregion
+            #region Question(2)
+            /* 2- Add an internal int copiesInStock = 5; field to Book.
+               Print it from Main. Does it compile? Why?
+            */
+            Console.WriteLine(book.copiesInStock);   
+            // Yes, it compiles.
+            // Why: internal members are accessible anywhere inside the SAME assembly (project),
+            // and Program and Book are both in the same project.
+            #endregion
+
 
         }
     }
