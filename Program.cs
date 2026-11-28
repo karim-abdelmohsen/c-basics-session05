@@ -4,7 +4,18 @@
     {
         static void Main(string[] args)
         {
-         
+
+            #region Question(1)
+            /* 1- Add a private string password = "secret"; field to a Book class.
+               Try to print it from Main (outside the class). What happens, and why?
+            */
+            Book book = new Book();
+             Console.WriteLine(book.password);  
+            // Compile Error CS0122
+            // What happens: compile error ('Book.password' is inaccessible due to its protection level).
+            // Why: private members are accessible ONLY inside the class that declares them.
+            #endregion
+
         }
     }
 }
