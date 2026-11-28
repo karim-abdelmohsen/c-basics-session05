@@ -36,8 +36,17 @@
                Add a Genre property to Book, assign it Genre.Science, and print it.
             */
             book.Genre = Genre.Science;
-            Console.WriteLine(book.Genre);   // Science
+            Console.WriteLine(book.Genre);
             #endregion
+            #region Question(5)
+            /* 5- Using the Genre enum above, print the underlying int value of
+               Genre.Fiction, Genre.NonFiction, and Genre.Science by casting each to int.
+            */
+            Console.WriteLine((int)Genre.Fiction);      // 0
+            Console.WriteLine((int)Genre.NonFiction);   // 1
+            Console.WriteLine((int)Genre.Science);      // 2
+            #endregion
+
 
 
 
